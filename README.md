@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello World, I'm Keshav Raturi! 👋
 
-<!--
-**KeshavRaturi/KeshavRaturi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### B.Tech Computer Science Engineering Student | Software Developer | Data Analyst | Data Science Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science Engineering student interested in exploring technology, developing practical solutions, and continuously improving my programming skills.
+
+### 🚀 About Me
+
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💻 Exploring software development and programming.
+- 🗄️ Interested in Databases and Data Analytics.
+- 🧠 Enjoy learning new technologies and solving problems.
+- 🌱 Currently working on strengthening my technical foundations.
+
+### 🛠️ Areas of Interest
+
+- Programming & Software Development
+- Database Management Systems
+- Data Analytics
+- Object-Oriented Programming
+- Problem Solving
+
+### 🎯 My Goal
+
+To continuously learn, build meaningful projects, and grow as a software developer.
+
+### 🤝 Let's Connect
+
+- LinkedIn: [Keshav Raturi](https://www.linkedin.com/in/keshav-raturi/)
+- GitHub: [KeshavRaturi](https://github.com/KeshavRaturi)
